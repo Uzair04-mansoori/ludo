@@ -1,0 +1,198 @@
+/*RESET CSS*/
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+	height: 100vh;
+	display: flex;
+	align-items: center;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+/*RESET CSS*/
+
+.container {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+    max-width: 920px;
+    box-sizing: border-box;
+}
+
+.ludo-body {
+    display: flex;
+    flex-flow: column;
+    border-radius: 70px;
+    overflow: hidden;
+    box-shadow: 0 0 10px 10px #ccc;
+}
+
+.item-side {
+    padding: 30px 55px;
+    width: 35%;
+    flex: 1;
+}
+
+.ludo-row {
+    display: flex;
+    flex-flow: wrap;
+}
+
+.ludo-item {
+    background-color: #ededed;
+    box-sizing: border-box;
+    min-height: 300px;
+}
+
+.item-green {
+	background-color: #02670b;
+}
+
+.item-yellow {
+    background-color: #e2b51c;
+}
+
+.item-red {
+    background-color: #e30002;
+}
+
+.item-blue {
+    background-color: #0097d0;
+}
+
+.ludo-dice {
+    width: 100%;
+    height: 100%;
+    background-color: #f1efef;
+    border-radius: 60px;
+    padding: 28px;
+    box-sizing: border-box;
+    display: flex;
+    flex-flow: wrap;
+    gap: 10%;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.dice-item {
+	width: 35%;
+	height: 67px;
+	border-radius: 500px;
+	background-color: orange;
+}
+
+.item-green .dice-item {
+    background-color: #02670b;
+}
+
+.item-yellow .dice-item {
+    background-color: #e2b51c;
+}
+
+.item-red .dice-item {
+    background-color: #e30002;
+}
+
+.item-blue .dice-item {
+    background-color: #0097d0;
+}
+
+.item-pieces {
+    display: flex;
+    flex-flow: wrap;
+    width: 19%;
+}
+
+.pieces {
+    width: 33.33%;
+    border: 2px solid #000;
+    box-sizing: border-box;
+}
+
+.ludo-row.row-2 .item-pieces {
+    width: 40.5%;
+    min-height: 170px;
+}
+
+.ludo-row.row-2 .item-pieces.pieces-winner {
+    width: 19%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ludo-row.row-2 .item-pieces .pieces {
+    width: 16.66%;
+}
+
+.pieces-yellow .color {
+	background-color: #e2b51c;
+}
+
+.pieces-red .color {
+    background-color: #e30002;
+}
+
+.pieces-blue .color {
+    background-color: #0097d0;
+}
+
+.pieces-green .color {
+    background-color: #02670b;
+}
+
+.ludo-row.row-2 .item-pieces.pieces-winner h5 {
+    font-size: 40px;
+    font-family: cursive;
+    text-transform: uppercase;
+    transform: rotate(45deg);
+}
+
+.ludo-dice-img {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
